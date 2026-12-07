@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "website-audit-tool"
+version = "1.0.0"
+description = "Website audit tool for student portfolios: scores accessibility, SEO, performance hints and modern HTML/CSS, with HTML and JSON reports."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Pardeep Patel" }]
+keywords = ["website audit tool", "accessibility", "seo", "portfolio", "html", "css", "playwright"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "License :: OSI Approved :: MIT License",
+  "Topic :: Software Development :: Quality Assurance",
+]
+dependencies = []
+
+[project.optional-dependencies]
+render = ["playwright>=1.40"]
+dev = ["pytest>=7"]
+
+[project.scripts]
+siteaudit = "siteaudit.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"

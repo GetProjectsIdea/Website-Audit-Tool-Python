@@ -1,0 +1,8 @@
+@import url("other.css");
+body { color: #aaaaaa; background-color: #ffffff; }
+.nav { float: left; width: 50%; }
+.box { float: right; color: #777 !important; background: #fff !important; }
+.a { color: red !important; } .b { color: red !important; } .c { color: red !important; } .d { color: red !important; }
+@font-face { font-family: "Fancy"; src: url("f.woff2"); }
+.spin { animation: spin 2s infinite; }
+@keyframes spin { to { transform: rotate(360deg); } }

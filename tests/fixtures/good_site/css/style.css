@@ -1,0 +1,10 @@
+:root { --bg: #ffffff; --fg: #1a1a1a; --accent: #0b5cad; }
+@font-face { font-family: "Inter"; src: url("inter.woff2") format("woff2"); font-display: swap; }
+body { margin: 0; font-family: system-ui, sans-serif; color: var(--fg); background: var(--bg); font-size: clamp(1rem, 1.2vw, 1.2rem); }
+nav { display: flex; gap: 1rem; padding: 1rem; }
+section { display: grid; gap: 1rem; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); }
+a { color: var(--accent); }
+a:focus-visible { outline: 3px solid currentColor; }
+@media (max-width: 600px) { nav { flex-direction: column; } }
+@media (prefers-color-scheme: dark) { :root { --bg: #111; --fg: #f5f5f5; } }
+@media (prefers-reduced-motion: no-preference) { a { transition: color .2s; } }

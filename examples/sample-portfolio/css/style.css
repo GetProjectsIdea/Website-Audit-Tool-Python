@@ -1,0 +1,7 @@
+body { font-family: Arial; color: #333; }
+.top { background: #222; }
+.nav a { color: #888; }
+.hero { background-color: #ffffff; color: #bbbbbb; text-align: center; }
+.projects { float: left; width: 70%; }
+.foot { clear: both; }
+.btn { transition: background .3s; }
